@@ -4,13 +4,13 @@
 
 <br/>
 
-<img src="https://img.shields.io/badge/Frontend_%26_Product_Lead-SpaceTech_EG-9B6BCC?style=flat-square&labelColor=21152E" alt="Frontend and Product Lead at SpaceTech EG" />
-<img src="https://img.shields.io/badge/Focus-SaaS_Products-C084FC?style=flat-square&labelColor=21152E" alt="Focus: SaaS products" />
-<img src="https://img.shields.io/badge/Based_in-Cairo,_Egypt-7C3AED?style=flat-square&labelColor=21152E" alt="Based in Cairo, Egypt" />
+<img src="https://img.shields.io/badge/Frontend_%26_Product_Lead-SpaceTech_EG-896BA1?style=flat-square&labelColor=1E1926" alt="Frontend and Product Lead at SpaceTech EG" />
+<img src="https://img.shields.io/badge/Focus-SaaS_Products-A78BBD?style=flat-square&labelColor=1E1926" alt="Focus: SaaS products" />
+<img src="https://img.shields.io/badge/Based_in-Cairo,_Egypt-75598F?style=flat-square&labelColor=1E1926" alt="Based in Cairo, Egypt" />
 
-<a href="https://www.linkedin.com/in/mohamed-abosoliman/"><img src="https://img.shields.io/badge/LinkedIn-Connect-9B6BCC?style=flat-square&labelColor=21152E" alt="LinkedIn" /></a>
-<a href="https://github.com/mohamedaboSoliman?tab=repositories"><img src="https://img.shields.io/badge/GitHub-Repositories-9B6BCC?style=flat-square&logo=github&logoColor=white&labelColor=21152E" alt="GitHub repositories" /></a>
-<a href="mailto:mohamedabosoliman1337@gmail.com"><img src="https://img.shields.io/badge/Email-Contact-9B6BCC?style=flat-square&logo=gmail&logoColor=white&labelColor=21152E" alt="Email" /></a>
+<a href="https://www.linkedin.com/in/mohamed-abosoliman/"><img src="https://img.shields.io/badge/LinkedIn-Connect-896BA1?style=flat-square&labelColor=1E1926" alt="LinkedIn" /></a>
+<a href="https://github.com/mohamedaboSoliman?tab=repositories"><img src="https://img.shields.io/badge/GitHub-Repositories-896BA1?style=flat-square&logo=github&logoColor=white&labelColor=1E1926" alt="GitHub repositories" /></a>
+<a href="mailto:mohamedabosoliman1337@gmail.com"><img src="https://img.shields.io/badge/Email-Contact-896BA1?style=flat-square&logo=gmail&logoColor=white&labelColor=1E1926" alt="Email" /></a>
 
 </div>
 
