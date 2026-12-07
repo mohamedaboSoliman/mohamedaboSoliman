@@ -24,11 +24,12 @@ I've shipped production platforms end to end as a solo developer, and I currentl
 
 | Project | What it is | Stack |
 |---|---|---|
-| 🌴 **Palmos** | Multi-tenant business OS for the Saudi market: merchant dashboard, customer app, admin panel. ZATCA, Moyasar, Tap, Foodics | React 18 · TS · Turborepo · .NET |
-| 🎯 **Genmarka** | Multi-tenant agency management: CRM pipelines, WhatsApp automations, RBAC | React 19 · ASP.NET Core 8 |
+| 🌴 **[Palmos](https://trypalmos.com/)** | Multi-tenant business OS for the Saudi market: merchant dashboard, customer app, admin panel. ZATCA, Moyasar, Tap, Foodics | React 18 · TS · Turborepo · .NET |
+| 🎯 **[Genmarka](https://genmarka.com/en)** | Multi-tenant agency management: CRM pipelines, WhatsApp automations, RBAC | React 19 · ASP.NET Core 8 |
 | 🛒 **[Rukn Plus](https://ruknplus.com)** | E-commerce with 2,000+ products and 137 brands | Laravel · React · TS · MySQL |
 | 🎓 **[Alsenjab LMS](https://alsenjab.com)** | Learning platform serving 1,244 students and 200 instructors | Laravel · React · Stripe |
-| 📦 **[Fulfillment & Inventory API](https://github.com/mohamedaboSoliman/Fulfillment-Inventory-Management)** | Multi-warehouse REST API, Clean Architecture, ~60 tests | ASP.NET Core 8 · EF Core · SQL Server · Docker |
+| 🏫 **[Al-Motafawq Academy](https://almotafawq.com/)** | Live one-on-one online tutoring platform for school students | Laravel · React |
+| 📚 **[Mortaqa Academy](https://mortaqa.net/)** | Interactive one-on-one remote tutoring platform for school students | Laravel · React |
 
 ### 🛠️ Tech Stack
 
@@ -41,14 +42,5 @@ I've shipped production platforms end to end as a solo developer, and I currentl
 ### 📊 GitHub Stats
 
 <div align="center">
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=mohamedaboSoliman&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" />
-  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=mohamedaboSoliman&layout=compact&theme=tokyonight&hide_border=true" />
-</div>
-
-<div align="center">
   <img src="https://streak-stats.demolab.com?user=mohamedaboSoliman&theme=tokyonight&hide_border=true" />
-</div>
-
-<div align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=mohamedaboSoliman&theme=tokyo-night&hide_border=true" width="95%" />
 </div>
